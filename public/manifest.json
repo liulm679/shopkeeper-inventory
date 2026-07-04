@@ -1,0 +1,26 @@
+{
+  "name": "小老板识货 - AI 智能盘点",
+  "short_name": "小老板识货",
+  "description": "拍货架照片 · AI 自动盘点 · 智能补货建议",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#FF6B35",
+  "background_color": "#FFF8F0",
+  "lang": "zh-CN",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

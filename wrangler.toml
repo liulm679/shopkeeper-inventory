@@ -1,0 +1,6 @@
+name = "xiaolaoban"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "./public"
+
+# 环境变量（部署时用 wrangler secret put AGNES_API_KEY 单独设置）
+# 临时 mock 模式：AGNES_API_KEY 不设也能跑（返回 mock 数据）
